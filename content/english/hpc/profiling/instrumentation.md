@@ -1,7 +1,7 @@
 ---
 title: Instrumentation
 weight: 1
-published: true
+# published: true
 ---
 
 <!-- pv in Linux, pipes -->

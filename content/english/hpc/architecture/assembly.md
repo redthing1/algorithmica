@@ -1,7 +1,7 @@
 ---
 title: Assembly Language
 weight: 1
-published: true
+# published: true
 ---
 
 CPUs are controlled with *machine language*, which is just a stream of binary-encoded instructions that specify

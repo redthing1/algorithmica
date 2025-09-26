@@ -1,7 +1,7 @@
 ---
 title: Binary Search
 weight: 1
-published: true
+# published: true
 ---
 
 <!-- mention interpolation search and radix trees? -->
